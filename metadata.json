@@ -1,0 +1,6 @@
+{
+  "name": "RailGuard BD",
+  "description": "Real-time train crossing monitoring and automated alert system for Bangladesh Railway.",
+  "requestFramePermissions": ["geolocation", "notifications"],
+  "majorCapabilities": ["real-time monitoring", "automated alerts", "AI analysis"]
+}
